@@ -19,3 +19,5 @@
 ![image](https://github.com/user-attachments/assets/4e9380cc-e729-420a-9ef5-29864e93ff73)
 
 9) Click Create Load Balancer.
+
+![image](https://github.com/user-attachments/assets/498ba02b-54de-42b8-a6a4-5fee02203c39)
