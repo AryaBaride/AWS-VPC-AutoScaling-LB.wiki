@@ -1,4 +1,4 @@
-1) Go to EC2 Dashboard → Load Balancers.
+> 1) Go to EC2 Dashboard → Load Balancers.
 2) Click Create Load Balancer.
 3) Choose Application Load Balancer (ALB).
 
